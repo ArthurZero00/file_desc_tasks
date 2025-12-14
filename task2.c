@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Read the last 10 bytes from a file by seeking backwards from the end
+ * of the file and then reading the data into a buffer.
+ */
+
 #include <stdio.h>
 #include <sys/types.h>
 #include <fcntl.h>

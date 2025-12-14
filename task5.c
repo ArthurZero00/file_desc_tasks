@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Open a file and truncate it to 0 bytes, effectively clearing all
+ * contents from the file.
+ */
+
 #include <stdio.h>
 #include <sys/types.h>
 #include <fcntl.h>

@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Open a file, seek to position 15, and truncate the file at that position,
+ * effectively removing all content after byte 15.
+ */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/types.h>

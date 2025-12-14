@@ -1,3 +1,10 @@
+/*
+ * Task Objective:
+ * Use pwrite() to write data at specific positions in a file (positions 5 and 10)
+ * without modifying the file descriptor's current position, then read and display
+ * the modified file contents.
+ */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/types.h>

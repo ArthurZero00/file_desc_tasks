@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Open a file and determine its size by seeking to the end of the file
+ * and printing the current file position offset.
+ */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/types.h>

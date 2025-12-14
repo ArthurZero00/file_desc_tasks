@@ -1,3 +1,10 @@
+/*
+ * Task Objective:
+ * Read the last 50 bytes from a file, write them at the beginning of the file,
+ * and truncate the file to 50 bytes, effectively keeping only the last 50 bytes
+ * and moving them to the start.
+ */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/types.h>

@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Read an entire file into memory and count the number of rows (newlines),
+ * words (spaces and newlines), and bytes (non-whitespace characters) in the file.
+ */
+
 #include <stdio.h>
 #include <unistd.h>
 #include <fcntl.h>

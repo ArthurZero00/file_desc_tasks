@@ -1,3 +1,9 @@
+/*
+ * Task Objective:
+ * Use pread() to read 10 bytes starting from position 4 in a file
+ * without modifying the file descriptor's current position.
+ */
+
 #include <stdio.h>
 #include <sys/types.h>
 #include <unistd.h>
